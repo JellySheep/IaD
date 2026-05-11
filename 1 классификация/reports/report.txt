@@ -1,0 +1,10 @@
+              precision    recall  f1-score   support
+
+       LEGAL       1.00      1.00      1.00     20105
+       SHELL       0.96      0.81      0.88        53
+         SQL       0.98      0.97      0.97       323
+         XSS       1.00      0.99      0.99      1591
+
+    accuracy                           1.00     22072
+   macro avg       0.98      0.94      0.96     22072
+weighted avg       1.00      1.00      1.00     22072
